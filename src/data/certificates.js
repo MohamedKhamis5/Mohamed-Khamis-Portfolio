@@ -14,7 +14,7 @@ const certificates = [
     id: 2,
     image: nt,
     title: "Mobile App Development",
-    org: "ITI",
+    org: "NTI",
     date: "Feb 2026",
     url: "https://www.linkedin.com/posts/mohamedkhamis5_mobile-app-development-certificate-ugcPost-7511076865147658241-GGQs/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFgVVpEBMDuwbro7-PRI3WYp2iQSeHVOPw4",
   },
