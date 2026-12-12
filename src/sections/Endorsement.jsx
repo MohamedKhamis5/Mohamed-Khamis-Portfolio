@@ -4,7 +4,7 @@ import endorses from "../data/endorses"
 function Endorsement() {
   return (
     <div
-      id="certificates"
+      id="testimonials"
       className="flex flex-col gap-6 lg:gap-10 min-h-100 bg-surface w-full py-14 px-7 md:px-10 lg:px-12"
     >
       <THead />

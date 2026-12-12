@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { FaBars } from "react-icons/fa6";
 import MobileNav from "./MobileNav";
 import Nav from "./Nav";
@@ -15,6 +15,38 @@ const links = [
 function NavWithBtn() {
   const [open, setOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("#home");
+
+  useEffect(() => {
+    const updateActiveSection = () => {
+      const { clientHeight, scrollHeight, scrollTop } = document.documentElement;
+
+      if (scrollTop + clientHeight >= scrollHeight - 1) {
+        setActiveSection(links[links.length - 1].href);
+        return;
+      }
+
+      const activationPoint = window.innerHeight * 0.35;
+      let currentSection = links[0].href;
+
+      links.forEach(({ href }) => {
+        const section = document.getElementById(href.slice(1));
+        if (section && section.getBoundingClientRect().top <= activationPoint) {
+          currentSection = href;
+        }
+      });
+
+      setActiveSection(currentSection);
+    };
+
+    updateActiveSection();
+    window.addEventListener("scroll", updateActiveSection, { passive: true });
+    window.addEventListener("resize", updateActiveSection);
+
+    return () => {
+      window.removeEventListener("scroll", updateActiveSection);
+      window.removeEventListener("resize", updateActiveSection);
+    };
+  }, []);
 
   const linkClass = (href) =>
     activeSection === href
