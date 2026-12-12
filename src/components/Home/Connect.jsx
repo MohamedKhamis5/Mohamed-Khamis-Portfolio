@@ -3,7 +3,7 @@ import { MdEmail } from "react-icons/md";
 function Connect() {
   return (
     <div className="flex items-center gap-3">
-        <p className="text-primary text-sm font-semibold tracking-wide lg:text-base">Connect : </p>
+        <p className="text-primary text-xs md:text-sm font-semibold tracking-wide lg:text-base">Connect : </p>
         <p className="flex items-center gap-1 text-sm font-semibold tracking-wide lg:text-base text-muted hover:text-primary transition-colors"><FaLinkedin /><a target="blank" href="https://www.linkedin.com/in/mohamedkhamis5">Linkedin</a></p>
         <p className="flex items-center gap-1 text-sm font-semibold tracking-wide lg:text-base text-muted hover:text-primary transition-colors"><FaGithub /><a target="blank" href="https://github.com/MohamedKhamis5">Github</a></p>
         <p className="flex items-center gap-1 text-sm font-semibold tracking-wide lg:text-base text-muted hover:text-primary transition-colors"><MdEmail /><a target="blank" href="mailto:mohamedkhamis2576@gmail.com">Email</a></p>
