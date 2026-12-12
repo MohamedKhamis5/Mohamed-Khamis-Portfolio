@@ -1,0 +1,57 @@
+import { useState } from "react";
+import { FaBars } from "react-icons/fa6";
+import MobileNav from "./MobileNav";
+import Nav from "./Nav";
+
+const links = [
+  { href: "#home", label: "Home" },
+  { href: "#about", label: "About" },
+  { href: "#projects", label: "Projects" },
+  { href: "#experience", label: "Experience" },
+  { href: "#certificates", label: "Certificates" },
+  { href: "#contact", label: "Contact" },
+];
+
+function NavWithBtn() {
+  const [open, setOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("#home");
+
+  const linkClass = (href) =>
+    activeSection === href
+      ? "font-semibold text-accent border-b md:border-b-2 text-center border-accent "
+      : "font-medium text-muted transition text-center hover:text-accent";
+
+  return (
+    <>
+    
+      <div className="flex items-center gap-1  lg:gap-55">
+        <a
+          href="#contact"
+          className="bg-accent text-white px-4 py-1 rounded-lg lg:text-sm lg:px-5 lg:py-1.5 font-semibold text-xs md:order-2"
+        >
+          Let's Talk
+        </a>
+        <div
+          className="bg-transparent text-primary w-11 h-11 flex justify-center items-center p-1 border-2 border-background rounded-full md:hidden"
+          onClick={() => setOpen(!open)}
+        >
+          <FaBars />
+        </div>
+        <MobileNav
+          open={open}
+          setOpen={setOpen}
+          linkClass={linkClass}
+          links={links}
+          setActiveSection={setActiveSection}
+        />
+        <Nav
+          linkClass={linkClass}
+          links={links}
+          setActiveSection={setActiveSection}
+        />
+      </div>
+    </>
+  );
+}
+
+export default NavWithBtn;
