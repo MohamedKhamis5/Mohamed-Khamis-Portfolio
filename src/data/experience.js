@@ -9,7 +9,7 @@ const experiences = [
     logo: depi,
     organization: "DEPI — Digital Egypt Pioneers Initiative",
     description:
-      "Round 5, Software Development Track, React Front-End specialization under iLearn.Bulding Maharti, a home-services marketplace, as the graduation project with a team,using Git and GitHub for collaboration.",
+      "Round 5, Software Development Track, React Front-End specialization under iLearn. Bulding Maharti, a home-services marketplace, as the graduation project with a team, using Git and GitHub for collaboration.",
     skills: [
       "React.js",
       "Tailwind CSS",
@@ -28,7 +28,7 @@ const experiences = [
     logo: iti,
     organization: "ITI — Information Technology Institute, Port Said",
     description:
-      "Intensive summer training in front-end development with React, building responsive userinterfaces and reusable components.",
+      "Intensive summer training in front-end development with React, building responsive user interfaces and reusable components.",
     skills: [
       "React.js",
       "Tailwind CSS",

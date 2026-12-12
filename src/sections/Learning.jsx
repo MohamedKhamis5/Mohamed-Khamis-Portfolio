@@ -15,7 +15,7 @@ function Learning() {
           "Web Development",
           "Machine Learning",
           "Logic Design",
-          "Network Fundimentals",
+          "Network Fundamentals",
           "Operating Systems",
           "Structure Programming",
           "Data Structure",
