@@ -19,8 +19,8 @@ const projects = [
     featured: true,
     hasGithub: true,
     githubUrl: "https://github.com/MohamedKhamis5/Local-Services-Platform",
-    hasLiveDemo: false,
-    liveDemoUrl: "",
+    hasLiveDemo: true,
+    liveDemoUrl: "https://maharty-self.vercel.app/",
   },
   {
     id: 2,

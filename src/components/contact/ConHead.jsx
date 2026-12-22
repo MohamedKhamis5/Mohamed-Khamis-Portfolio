@@ -1,3 +1,5 @@
+import SocialLinks from "../SocialLinks";
+
 function ConHead() {
   return (
     <div className=" lg:w-130 py-8 flex flex-col gap-3">
@@ -8,6 +10,7 @@ function ConHead() {
       <p className="text-text">
         Let's collaborate and create something meaningful.
       </p>
+      <SocialLinks className="mt-1" />
     </div>
   );
 }
