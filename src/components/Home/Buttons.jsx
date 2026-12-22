@@ -11,7 +11,7 @@ function Buttons() {
       </button>
       <button type="button">
         <a
-          href="/Mohamed_Khamis_CV%20(3).pdf"
+          href="/public/Mohamed Khamis CV.pdf"
           download
           className="block w-full p-3 md:w-fit bg-surface text-primary border border-primary rounded-xl font-semibold text-sm tracking-wide"
         >
