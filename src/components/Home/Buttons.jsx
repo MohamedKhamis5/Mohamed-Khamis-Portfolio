@@ -4,7 +4,7 @@ function Buttons() {
       <button type="button">
         <a
           href="#projects"
-          className="block w-full md:w-fit p-3 bg-accent text-white rounded-xl font-semibold text-sm tracking-wide"
+          className="block w-full md:w-fit p-3 bg-accent text-white rounded-xl font-semibold text-sm tracking-wide transition duration-200 hover:scale-110"
         >
           Explore My Work
         </a>
@@ -13,7 +13,7 @@ function Buttons() {
         <a
           href="/public/Mohamed Khamis CV.pdf"
           download
-          className="block w-full p-3 md:w-fit bg-surface text-primary border border-primary rounded-xl font-semibold text-sm tracking-wide"
+          className="block w-full p-3 md:w-fit bg-surface text-primary border border-primary rounded-xl font-semibold text-sm tracking-wide transition duration-200 hover:scale-110"
         >
           Download CV
         </a>

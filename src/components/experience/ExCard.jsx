@@ -1,7 +1,10 @@
 function ExCard({ experience }) {
-  const { title, logo, organization, description, skills, date ,yes } = experience;
+  const { title, logo, organization, description, skills, date, yes } =
+    experience;
   return (
-    <div className={` w-full p-4 flex flex-col gap-3 rounded-xl ${yes?"bg-background":"bg-surface"}`}>
+    <div
+      className={` w-full p-4 flex flex-col gap-3 rounded-xl ${yes ? "bg-background" : "bg-surface"}`}
+    >
       <div className="flex flex-wrap gap-x-6 gap-y-2 md:flex-nowrap">
         <img src={logo} alt="company" className="w-10 h-10 object-contain" />
         <div className="flex min-w-0 flex-1 flex-col gap-1">

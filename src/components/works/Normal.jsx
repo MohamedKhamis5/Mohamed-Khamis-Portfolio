@@ -23,7 +23,7 @@ function Normal({
         <FeaturedPData title={title} description={description} />
 
         <FeaturedSkills skills={skills} />
-        {(hasGithub || hasLiveDemo) &&<hr className="mt-auto" />}
+        {(hasGithub || hasLiveDemo) && <hr className="mt-auto" />}
         <FeaturedBtns
           hasGithub={hasGithub}
           githubUrl={githubUrl}

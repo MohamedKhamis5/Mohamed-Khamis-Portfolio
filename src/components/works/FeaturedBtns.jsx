@@ -7,7 +7,7 @@ function FeaturedBtns({hasGithub,hasLiveDemo,githubUrl,liveDemoUrl}) {
             <a
               href={githubUrl}
               target="blank"
-              className="w-full md:w-fit bg-surface text-xs lg:text-sm font-semibold border border-accent rounded-lg text-accent px-3 py-1.5 flex items-center justify-center gap-2"
+              className="w-full md:w-fit bg-surface text-xs lg:text-sm font-semibold border border-accent rounded-lg text-accent px-3 py-1.5 flex items-center justify-center gap-2 transition duration-200 hover:scale-110"
             >
               <FaGithub /> Github Repo
             </a>
@@ -16,7 +16,7 @@ function FeaturedBtns({hasGithub,hasLiveDemo,githubUrl,liveDemoUrl}) {
             <a
               href={liveDemoUrl}
               target="blank"
-              className="w-full md:w-fit bg-accent text-xs lg:text-sm font-semibold border border-surface rounded-lg text-surface px-3 py-1.5 flex items-center justify-center gap-2 "
+              className="w-full md:w-fit bg-accent text-xs lg:text-sm font-semibold border border-surface rounded-lg text-surface px-3 py-1.5 flex items-center justify-center gap-2 transition duration-200 hover:scale-110"
             >
               <VscLiveShare /> Live Demo
             </a>

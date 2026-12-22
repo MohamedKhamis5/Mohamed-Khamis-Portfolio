@@ -102,7 +102,7 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={isSending}
-          className="ml-auto flex h-14 items-center gap-2.5 rounded-lg bg-[#184e47] px-8 font-semibold text-white hover:bg-[#123d37] disabled:cursor-not-allowed disabled:opacity-60"
+          className="ml-auto flex h-14 items-center gap-2.5 rounded-lg bg-[#184e47] px-8 font-semibold text-white transition duration-200 hover:bg-[#123d37] hover:scale-110 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:scale-100"
         >
           {isSending ? "Sending..." : "Send Message"}
           <MdOutlineSend className="text-lg" />

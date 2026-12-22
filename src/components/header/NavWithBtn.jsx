@@ -50,8 +50,8 @@ function NavWithBtn() {
 
   const linkClass = (href) =>
     activeSection === href
-      ? "font-semibold text-accent border-b md:border-b-2 text-center border-accent "
-      : "font-medium text-muted transition text-center hover:text-accent";
+      ? "font-semibold text-accent border-b md:border-b-2 text-center border-accent transition duration-200 hover:scale-110"
+      : "font-medium text-muted transition duration-200 text-center hover:text-accent hover:scale-110";
 
   return (
     <>
@@ -59,7 +59,7 @@ function NavWithBtn() {
       <div className="flex items-center gap-1  lg:gap-55">
         <a
           href="#contact"
-          className="bg-accent text-white px-4 py-1 rounded-lg lg:text-sm lg:px-5 lg:py-1.5 font-semibold text-xs md:order-2"
+          className="bg-accent text-white px-4 py-1 rounded-lg lg:text-sm lg:px-5 lg:py-1.5 font-semibold text-xs md:order-2 transition duration-200 hover:scale-110"
         >
           Let's Talk
         </a>
