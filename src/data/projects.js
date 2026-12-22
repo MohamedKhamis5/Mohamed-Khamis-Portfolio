@@ -7,7 +7,6 @@ import calculator from "../assets/calculator.webp";
 import converter from "../assets/currency-converter.webp";
 import invitation from "../assets/wedding-invitation.webp";
 
-
 const projects = [
   {
     id: 1,
@@ -63,6 +62,19 @@ const projects = [
   },
   {
     id: 5,
+    title: "Digital Invitation",
+    description:
+      "An elegant Arabic wedding invitation page with a golden design, the couple's names, the wedding date, and an opening interaction.",
+    image: invitation,
+    skills: ["HTML", "CSS", "JavaScript"],
+    featured: false,
+    hasGithub: true,
+    githubUrl: "https://github.com/MohamedKhamis5/Digital-Invitation",
+    hasLiveDemo: true,
+    liveDemoUrl: "https://digital-invitation-zs.vercel.app/",
+  },
+  {
+    id: 6,
     title: "Start Line",
     description:
       "An internship board with live search, category and location filters, and dynamic detail pages for every opportunity.",
@@ -74,20 +86,6 @@ const projects = [
     hasLiveDemo: true,
     liveDemoUrl: "https://start-line-psi.vercel.app/",
   },
-  {
-    id: 6,
-    title: "Calculator",
-    description:
-      "A clean calculator app for basic arithmetic operations, with a simple keypad and an easy-to-read display.",
-    image: calculator,
-    skills: ["HTML", "CSS", "JavaScript"],
-    featured: false,
-    hasGithub: false,
-    githubUrl: "",
-    hasLiveDemo: false,
-    liveDemoUrl: "",
-  },
-
   {
     id: 7,
     title: "Currency Converter",
@@ -103,16 +101,16 @@ const projects = [
   },
   {
     id: 8,
-    title: "Digital Invitation",
+    title: "Calculator",
     description:
-      "An elegant Arabic wedding invitation page with a golden design, the couple's names, the wedding date, and an opening interaction.",
-    image: invitation,
+      "A clean calculator app for basic arithmetic operations, with a simple keypad and an easy-to-read display.",
+    image: calculator,
     skills: ["HTML", "CSS", "JavaScript"],
     featured: false,
-    hasGithub: true,
-    githubUrl: "https://github.com/MohamedKhamis5/Digital-Invitation",
-    hasLiveDemo: true,
-    liveDemoUrl: "https://digital-invitation-zs.vercel.app/",
+    hasGithub: false,
+    githubUrl: "",
+    hasLiveDemo: false,
+    liveDemoUrl: "",
   },
 ];
 export default projects;
