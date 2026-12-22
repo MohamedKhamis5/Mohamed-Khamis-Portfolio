@@ -83,7 +83,7 @@ const projects = [
     featured: false,
     hasGithub: true,
     githubUrl: "https://github.com/MohamedKhamis5/Start-Line",
-    hasLiveDemo: true,
+    hasLiveDemo: false,
     liveDemoUrl: "https://start-line-psi.vercel.app/",
   },
   {
